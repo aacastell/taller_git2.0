@@ -21,10 +21,10 @@ app.config.suppress_callback_exceptions = True
 
 # Load data from csv
 def load_data():
-    # To do: Completar la función 
     return pd.read_csv("datos_energia.csv",
                      parse_dates=['time'],
                      dayfirst=True).set_index('time')
+
 
 # Cargar datos
 data = load_data()
